@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T08:35:05.446Z",
+  "updatedAt": "2026-12-04T08:35:18.504Z",
   "problems": [
     {
       "frontendId": "41",
@@ -44,6 +44,26 @@
           "path": "Java/LeetCode/0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.java",
           "sha": "0b4558f46e1926303e22327827f95b882e1fc2fe",
           "lastSyncedAt": "2026-12-04T08:33:37.538Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2215",
+      "title": "Find the Difference of Two Arrays",
+      "slug": "find-the-difference-of-two-arrays",
+      "problemName": "2215-find-the-difference-of-two-arrays",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-difference-of-two-arrays/",
+      "folderPath": "Java/LeetCode/2215-find-the-difference-of-two-arrays/",
+      "readmePath": "Java/LeetCode/2215-find-the-difference-of-two-arrays/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2215-find-the-difference-of-two-arrays.java",
+          "path": "Java/LeetCode/2215-find-the-difference-of-two-arrays/2215-find-the-difference-of-two-arrays.java",
+          "sha": "e0982de86ab8c8c51075be74a21823603886b095",
+          "lastSyncedAt": "2026-12-04T08:35:18.504Z"
         }
       ]
     }
