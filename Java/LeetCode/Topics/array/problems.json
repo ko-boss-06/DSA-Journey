@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T08:35:18.504Z",
+  "updatedAt": "2026-12-04T08:35:27.188Z",
   "problems": [
     {
       "frontendId": "41",
@@ -44,6 +44,26 @@
           "path": "Java/LeetCode/0121-best-time-to-buy-and-sell-stock/0121-best-time-to-buy-and-sell-stock.java",
           "sha": "0b4558f46e1926303e22327827f95b882e1fc2fe",
           "lastSyncedAt": "2026-12-04T08:33:37.538Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2149",
+      "title": "Rearrange Array Elements by Sign",
+      "slug": "rearrange-array-elements-by-sign",
+      "problemName": "2149-rearrange-array-elements-by-sign",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rearrange-array-elements-by-sign/",
+      "folderPath": "Java/LeetCode/2149-rearrange-array-elements-by-sign/",
+      "readmePath": "Java/LeetCode/2149-rearrange-array-elements-by-sign/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2149-rearrange-array-elements-by-sign.java",
+          "path": "Java/LeetCode/2149-rearrange-array-elements-by-sign/2149-rearrange-array-elements-by-sign.java",
+          "sha": "05808712abffd88dbb0475e25fd52f53627a5d28",
+          "lastSyncedAt": "2026-12-04T08:35:27.188Z"
         }
       ]
     },
