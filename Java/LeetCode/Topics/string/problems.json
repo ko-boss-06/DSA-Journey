@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-04T08:23:00.401Z",
+  "updatedAt": "2026-12-04T08:24:00.603Z",
   "problems": [
+    {
+      "frontendId": "6",
+      "title": "Zigzag Conversion",
+      "slug": "zigzag-conversion",
+      "problemName": "0006-zigzag-conversion",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/zigzag-conversion/",
+      "folderPath": "Java/LeetCode/0006-zigzag-conversion/",
+      "readmePath": "Java/LeetCode/0006-zigzag-conversion/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0006-zigzag-conversion.java",
+          "path": "Java/LeetCode/0006-zigzag-conversion/0006-zigzag-conversion.java",
+          "sha": "2b53d70ea4c0745c79936ed63eeed293ed022cb4",
+          "lastSyncedAt": "2026-12-04T08:24:00.603Z"
+        }
+      ]
+    },
     {
       "frontendId": "3884",
       "title": "First Matching Character From Both Ends",
