@@ -5,8 +5,28 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-04T08:23:17.213Z",
+  "updatedAt": "2026-12-04T08:24:08.724Z",
   "problems": [
+    {
+      "frontendId": "41",
+      "title": "First Missing Positive",
+      "slug": "first-missing-positive",
+      "problemName": "0041-first-missing-positive",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/first-missing-positive/",
+      "folderPath": "Java/LeetCode/0041-first-missing-positive/",
+      "readmePath": "Java/LeetCode/0041-first-missing-positive/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0041-first-missing-positive.java",
+          "path": "Java/LeetCode/0041-first-missing-positive/0041-first-missing-positive.java",
+          "sha": "66f9e4f1a30f8598cf55d76d04d67d641fc0d195",
+          "lastSyncedAt": "2026-12-04T08:24:08.724Z"
+        }
+      ]
+    },
     {
       "frontendId": "121",
       "title": "Best Time to Buy and Sell Stock",
