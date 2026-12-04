@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-04T08:23:41.164Z",
+  "updatedAt": "2026-12-04T08:24:23.718Z",
   "problems": [
     {
       "frontendId": "50",
@@ -24,6 +24,26 @@
           "path": "Java/LeetCode/0050-powx-n/0050-powx-n.java",
           "sha": "a8062a8b233039eae11f5ae49a52f68c94bc2986",
           "lastSyncedAt": "2026-12-04T08:23:41.164Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "507",
+      "title": "Perfect Number",
+      "slug": "perfect-number",
+      "problemName": "0507-perfect-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/perfect-number/",
+      "folderPath": "Java/LeetCode/0507-perfect-number/",
+      "readmePath": "Java/LeetCode/0507-perfect-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0507-perfect-number.java",
+          "path": "Java/LeetCode/0507-perfect-number/0507-perfect-number.java",
+          "sha": "e6b457db8be0584555b33374c3896a0bc734e8c3",
+          "lastSyncedAt": "2026-12-04T08:24:23.718Z"
         }
       ]
     }
