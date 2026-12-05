@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-05T17:05:18.409Z",
+  "updatedAt": "2026-12-05T17:06:06.347Z",
   "problems": [
     {
       "frontendId": "41",
@@ -83,7 +83,7 @@
           "filename": "2610-convert-an-array-into-a-2d-array-with-conditions.java",
           "path": "Java/LeetCode/2610-convert-an-array-into-a-2d-array-with-conditions/2610-convert-an-array-into-a-2d-array-with-conditions.java",
           "sha": "87a87ad24b90663d5937ffb68ae88c48a9306bfd",
-          "lastSyncedAt": "2026-12-05T17:05:18.409Z"
+          "lastSyncedAt": "2026-12-05T17:06:06.347Z"
         }
       ]
     }
