@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-05T16:30:48.058Z",
+  "updatedAt": "2026-12-05T16:31:11.093Z",
   "problems": [
     {
       "frontendId": "50",
@@ -84,6 +84,26 @@
           "path": "Java/LeetCode/3512-minimum-operations-to-make-array-sum-divisible-by-k/3512-minimum-operations-to-make-array-sum-divisible-by-k.java",
           "sha": "8eb8b793ce93ca74cb886462c35d397da553b278",
           "lastSyncedAt": "2026-12-05T16:30:35.970Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3736",
+      "title": "Minimum Moves to Equal Array Elements III",
+      "slug": "minimum-moves-to-equal-array-elements-iii",
+      "problemName": "3736-minimum-moves-to-equal-array-elements-iii",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-moves-to-equal-array-elements-iii/",
+      "folderPath": "Java/LeetCode/3736-minimum-moves-to-equal-array-elements-iii/",
+      "readmePath": "Java/LeetCode/3736-minimum-moves-to-equal-array-elements-iii/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3736-minimum-moves-to-equal-array-elements-iii.java",
+          "path": "Java/LeetCode/3736-minimum-moves-to-equal-array-elements-iii/3736-minimum-moves-to-equal-array-elements-iii.java",
+          "sha": "bea0e09e849b3d13694c3b42041b165e56e99a43",
+          "lastSyncedAt": "2026-12-05T16:31:11.093Z"
         }
       ]
     }
