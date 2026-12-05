@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "prefix-sum",
+    "name": "Prefix Sum",
+    "tagId": "61068"
+  },
+  "updatedAt": "2026-12-05T16:30:46.802Z",
+  "problems": [
+    {
+      "frontendId": "209",
+      "title": "Minimum Size Subarray Sum",
+      "slug": "minimum-size-subarray-sum",
+      "problemName": "0209-minimum-size-subarray-sum",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-size-subarray-sum/",
+      "folderPath": "Java/LeetCode/0209-minimum-size-subarray-sum/",
+      "readmePath": "Java/LeetCode/0209-minimum-size-subarray-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0209-minimum-size-subarray-sum.java",
+          "path": "Java/LeetCode/0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.java",
+          "sha": "eb67716e8e79417c6ae8986307e4b774461a0988",
+          "lastSyncedAt": "2026-12-05T16:30:46.802Z"
+        }
+      ]
+    }
+  ]
+}
