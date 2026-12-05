@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "matrix",
+    "name": "Matrix",
+    "tagId": "61053"
+  },
+  "updatedAt": "2026-12-05T16:31:46.201Z",
+  "problems": [
+    {
+      "frontendId": "48",
+      "title": "Rotate Image",
+      "slug": "rotate-image",
+      "problemName": "0048-rotate-image",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-image/",
+      "folderPath": "Java/LeetCode/0048-rotate-image/",
+      "readmePath": "Java/LeetCode/0048-rotate-image/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0048-rotate-image.java",
+          "path": "Java/LeetCode/0048-rotate-image/0048-rotate-image.java",
+          "sha": "f3a2381e8941c17af4b629bbb8ddb87b2c43dd22",
+          "lastSyncedAt": "2026-12-05T16:31:46.201Z"
+        }
+      ]
+    }
+  ]
+}
