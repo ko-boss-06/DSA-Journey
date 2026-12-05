@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-05T16:31:19.316Z",
+  "updatedAt": "2026-12-05T16:31:31.686Z",
   "problems": [
     {
       "frontendId": "50",
@@ -44,6 +44,26 @@
           "path": "Java/LeetCode/0189-rotate-array/0189-rotate-array.java",
           "sha": "27dd6c195fb30b69e571b6a56b6794071363fbe6",
           "lastSyncedAt": "2026-12-05T16:30:48.058Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "453",
+      "title": "Minimum Moves to Equal Array Elements",
+      "slug": "minimum-moves-to-equal-array-elements",
+      "problemName": "0453-minimum-moves-to-equal-array-elements",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-moves-to-equal-array-elements/",
+      "folderPath": "Java/LeetCode/0453-minimum-moves-to-equal-array-elements/",
+      "readmePath": "Java/LeetCode/0453-minimum-moves-to-equal-array-elements/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0453-minimum-moves-to-equal-array-elements.java",
+          "path": "Java/LeetCode/0453-minimum-moves-to-equal-array-elements/0453-minimum-moves-to-equal-array-elements.java",
+          "sha": "ccacd20fc4d710de55d455350d2175b7df542cef",
+          "lastSyncedAt": "2026-12-05T16:31:31.686Z"
         }
       ]
     },
