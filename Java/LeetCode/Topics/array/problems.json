@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-05T16:30:30.336Z",
+  "updatedAt": "2026-12-05T16:30:35.970Z",
   "problems": [
     {
       "frontendId": "41",
@@ -164,6 +164,26 @@
           "path": "Java/LeetCode/2215-find-the-difference-of-two-arrays/2215-find-the-difference-of-two-arrays.java",
           "sha": "e0982de86ab8c8c51075be74a21823603886b095",
           "lastSyncedAt": "2026-12-05T16:28:56.001Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3512",
+      "title": "Minimum Operations to Make Array Sum Divisible by K",
+      "slug": "minimum-operations-to-make-array-sum-divisible-by-k",
+      "problemName": "3512-minimum-operations-to-make-array-sum-divisible-by-k",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-operations-to-make-array-sum-divisible-by-k/",
+      "folderPath": "Java/LeetCode/3512-minimum-operations-to-make-array-sum-divisible-by-k/",
+      "readmePath": "Java/LeetCode/3512-minimum-operations-to-make-array-sum-divisible-by-k/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3512-minimum-operations-to-make-array-sum-divisible-by-k.java",
+          "path": "Java/LeetCode/3512-minimum-operations-to-make-array-sum-divisible-by-k/3512-minimum-operations-to-make-array-sum-divisible-by-k.java",
+          "sha": "8eb8b793ce93ca74cb886462c35d397da553b278",
+          "lastSyncedAt": "2026-12-05T16:30:35.970Z"
         }
       ]
     }
