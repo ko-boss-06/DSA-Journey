@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-05T16:26:59.023Z",
+  "updatedAt": "2026-12-05T16:27:29.639Z",
   "problems": [
     {
       "frontendId": "6",
@@ -24,6 +24,26 @@
           "path": "Java/LeetCode/0006-zigzag-conversion/0006-zigzag-conversion.java",
           "sha": "2b53d70ea4c0745c79936ed63eeed293ed022cb4",
           "lastSyncedAt": "2026-12-05T16:24:23.026Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "242",
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
+      "problemName": "0242-valid-anagram",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-anagram/",
+      "folderPath": "Java/LeetCode/0242-valid-anagram/",
+      "readmePath": "Java/LeetCode/0242-valid-anagram/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0242-valid-anagram.java",
+          "path": "Java/LeetCode/0242-valid-anagram/0242-valid-anagram.java",
+          "sha": "8ed7b56eeb57682a1a9f136c15eaf912e84eea70",
+          "lastSyncedAt": "2026-12-05T16:27:29.639Z"
         }
       ]
     },
