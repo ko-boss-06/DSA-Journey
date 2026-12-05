@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-05T16:31:05.246Z",
+  "updatedAt": "2026-12-05T17:05:18.409Z",
   "problems": [
     {
       "frontendId": "41",
@@ -64,6 +64,26 @@
           "path": "Java/LeetCode/2215-find-the-difference-of-two-arrays/2215-find-the-difference-of-two-arrays.java",
           "sha": "e0982de86ab8c8c51075be74a21823603886b095",
           "lastSyncedAt": "2026-12-05T16:28:56.001Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2610",
+      "title": "Convert an Array Into a 2D Array With Conditions",
+      "slug": "convert-an-array-into-a-2d-array-with-conditions",
+      "problemName": "2610-convert-an-array-into-a-2d-array-with-conditions",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/convert-an-array-into-a-2d-array-with-conditions/",
+      "folderPath": "Java/LeetCode/2610-convert-an-array-into-a-2d-array-with-conditions/",
+      "readmePath": "Java/LeetCode/2610-convert-an-array-into-a-2d-array-with-conditions/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2610-convert-an-array-into-a-2d-array-with-conditions.java",
+          "path": "Java/LeetCode/2610-convert-an-array-into-a-2d-array-with-conditions/2610-convert-an-array-into-a-2d-array-with-conditions.java",
+          "sha": "87a87ad24b90663d5937ffb68ae88c48a9306bfd",
+          "lastSyncedAt": "2026-12-05T17:05:18.409Z"
         }
       ]
     }
