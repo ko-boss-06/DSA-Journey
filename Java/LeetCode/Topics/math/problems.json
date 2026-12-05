@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-05T16:24:08.769Z",
+  "updatedAt": "2026-12-05T16:24:33.343Z",
   "problems": [
     {
       "frontendId": "50",
@@ -43,7 +43,7 @@
           "filename": "0507-perfect-number.java",
           "path": "Java/LeetCode/0507-perfect-number/0507-perfect-number.java",
           "sha": "e6b457db8be0584555b33374c3896a0bc734e8c3",
-          "lastSyncedAt": "2026-12-04T08:35:10.319Z"
+          "lastSyncedAt": "2026-12-05T16:24:33.343Z"
         }
       ]
     }
