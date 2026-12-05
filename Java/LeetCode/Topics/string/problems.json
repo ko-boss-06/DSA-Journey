@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-05T16:28:39.045Z",
+  "updatedAt": "2026-12-05T16:28:49.252Z",
   "problems": [
     {
       "frontendId": "6",
@@ -44,6 +44,26 @@
           "path": "Java/LeetCode/0020-valid-parentheses/0020-valid-parentheses.java",
           "sha": "6b27a78a46177538d7a267f1603beb82253a5fac",
           "lastSyncedAt": "2026-12-05T16:28:29.910Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "28",
+      "title": "Find the Index of the First Occurrence in a String",
+      "slug": "find-the-index-of-the-first-occurrence-in-a-string",
+      "problemName": "0028-find-the-index-of-the-first-occurrence-in-a-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string/",
+      "folderPath": "Java/LeetCode/0028-find-the-index-of-the-first-occurrence-in-a-string/",
+      "readmePath": "Java/LeetCode/0028-find-the-index-of-the-first-occurrence-in-a-string/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0028-find-the-index-of-the-first-occurrence-in-a-string.java",
+          "path": "Java/LeetCode/0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.java",
+          "sha": "d03d04450066eedb048714ca31a3af296493e0ef",
+          "lastSyncedAt": "2026-12-05T16:28:49.252Z"
         }
       ]
     },
