@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-05T16:31:19.596Z",
+  "updatedAt": "2026-12-05T16:31:38.633Z",
   "problems": [
     {
       "frontendId": "28",
@@ -23,7 +23,7 @@
           "filename": "0028-find-the-index-of-the-first-occurrence-in-a-string.java",
           "path": "Java/LeetCode/0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.java",
           "sha": "d03d04450066eedb048714ca31a3af296493e0ef",
-          "lastSyncedAt": "2026-12-05T16:28:49.252Z"
+          "lastSyncedAt": "2026-12-05T16:31:38.633Z"
         }
       ]
     },
