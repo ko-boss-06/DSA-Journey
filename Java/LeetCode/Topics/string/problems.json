@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-05T16:28:49.252Z",
+  "updatedAt": "2026-12-05T16:30:29.070Z",
   "problems": [
     {
       "frontendId": "6",
@@ -64,6 +64,26 @@
           "path": "Java/LeetCode/0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.java",
           "sha": "d03d04450066eedb048714ca31a3af296493e0ef",
           "lastSyncedAt": "2026-12-05T16:28:49.252Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "58",
+      "title": "Length of Last Word",
+      "slug": "length-of-last-word",
+      "problemName": "0058-length-of-last-word",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/length-of-last-word/",
+      "folderPath": "Java/LeetCode/0058-length-of-last-word/",
+      "readmePath": "Java/LeetCode/0058-length-of-last-word/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0058-length-of-last-word.java",
+          "path": "Java/LeetCode/0058-length-of-last-word/0058-length-of-last-word.java",
+          "sha": "0968f42abbc07eb9ca2dd7eed53f625cb7571c73",
+          "lastSyncedAt": "2026-12-05T16:30:29.070Z"
         }
       ]
     },
