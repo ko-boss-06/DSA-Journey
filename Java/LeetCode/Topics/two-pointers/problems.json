@@ -5,8 +5,28 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-05T16:25:19.527Z",
+  "updatedAt": "2026-12-05T16:26:11.362Z",
   "problems": [
+    {
+      "frontendId": "189",
+      "title": "Rotate Array",
+      "slug": "rotate-array",
+      "problemName": "0189-rotate-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/rotate-array/",
+      "folderPath": "Java/LeetCode/0189-rotate-array/",
+      "readmePath": "Java/LeetCode/0189-rotate-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0189-rotate-array.java",
+          "path": "Java/LeetCode/0189-rotate-array/0189-rotate-array.java",
+          "sha": "27dd6c195fb30b69e571b6a56b6794071363fbe6",
+          "lastSyncedAt": "2026-12-05T16:26:11.362Z"
+        }
+      ]
+    },
     {
       "frontendId": "2149",
       "title": "Rearrange Array Elements by Sign",
