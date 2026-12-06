@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-06T16:23:05.444Z",
+  "updatedAt": "2026-12-06T16:24:45.927Z",
   "problems": [
     {
       "frontendId": "6",
@@ -144,6 +144,26 @@
           "path": "Java/LeetCode/0796-rotate-string/0796-rotate-string.java",
           "sha": "4586130f0b6fd508ad800aa8424e71d99d9a32ef",
           "lastSyncedAt": "2026-12-06T16:18:15.509Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1678",
+      "title": "Goal Parser Interpretation",
+      "slug": "goal-parser-interpretation",
+      "problemName": "1678-goal-parser-interpretation",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/goal-parser-interpretation/",
+      "folderPath": "Java/LeetCode/1678-goal-parser-interpretation/",
+      "readmePath": "Java/LeetCode/1678-goal-parser-interpretation/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1678-goal-parser-interpretation.java",
+          "path": "Java/LeetCode/1678-goal-parser-interpretation/1678-goal-parser-interpretation.java",
+          "sha": "5ebc4ab264897b76bed2ef7dd0f2f4db37b5f79f",
+          "lastSyncedAt": "2026-12-06T16:24:45.927Z"
         }
       ]
     },
