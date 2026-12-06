@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-06T16:24:58.781Z",
+  "updatedAt": "2026-12-06T16:25:29.153Z",
   "problems": [
     {
       "frontendId": "6",
@@ -144,6 +144,26 @@
           "path": "Java/LeetCode/0796-rotate-string/0796-rotate-string.java",
           "sha": "4586130f0b6fd508ad800aa8424e71d99d9a32ef",
           "lastSyncedAt": "2026-12-06T16:18:15.509Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "921",
+      "title": "Minimum Add to Make Parentheses Valid",
+      "slug": "minimum-add-to-make-parentheses-valid",
+      "problemName": "0921-minimum-add-to-make-parentheses-valid",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/",
+      "folderPath": "Java/LeetCode/0921-minimum-add-to-make-parentheses-valid/",
+      "readmePath": "Java/LeetCode/0921-minimum-add-to-make-parentheses-valid/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0921-minimum-add-to-make-parentheses-valid.java",
+          "path": "Java/LeetCode/0921-minimum-add-to-make-parentheses-valid/0921-minimum-add-to-make-parentheses-valid.java",
+          "sha": "9f893da92491935ca53b07ec0d1a0c59a135082a",
+          "lastSyncedAt": "2026-12-06T16:25:29.153Z"
         }
       ]
     },
