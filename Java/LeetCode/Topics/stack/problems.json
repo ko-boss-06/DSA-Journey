@@ -5,7 +5,7 @@
     "name": "Stack",
     "tagId": "15"
   },
-  "updatedAt": "2026-12-06T16:18:54.790Z",
+  "updatedAt": "2026-12-06T16:24:58.781Z",
   "problems": [
     {
       "frontendId": "20",
@@ -24,6 +24,26 @@
           "path": "Java/LeetCode/0020-valid-parentheses/0020-valid-parentheses.java",
           "sha": "6b27a78a46177538d7a267f1603beb82253a5fac",
           "lastSyncedAt": "2026-12-06T16:18:54.790Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1021",
+      "title": "Remove Outermost Parentheses",
+      "slug": "remove-outermost-parentheses",
+      "problemName": "1021-remove-outermost-parentheses",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/remove-outermost-parentheses/",
+      "folderPath": "Java/LeetCode/1021-remove-outermost-parentheses/",
+      "readmePath": "Java/LeetCode/1021-remove-outermost-parentheses/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1021-remove-outermost-parentheses.java",
+          "path": "Java/LeetCode/1021-remove-outermost-parentheses/1021-remove-outermost-parentheses.java",
+          "sha": "e8194b32d1f7a8b717a2d1e8766fb812ade4847f",
+          "lastSyncedAt": "2026-12-06T16:24:58.781Z"
         }
       ]
     }
