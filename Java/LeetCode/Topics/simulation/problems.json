@@ -5,8 +5,28 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-06T16:21:37.926Z",
+  "updatedAt": "2026-12-06T16:22:00.119Z",
   "problems": [
+    {
+      "frontendId": "1688",
+      "title": "Count of Matches in Tournament",
+      "slug": "count-of-matches-in-tournament",
+      "problemName": "1688-count-of-matches-in-tournament",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-of-matches-in-tournament/",
+      "folderPath": "Java/LeetCode/1688-count-of-matches-in-tournament/",
+      "readmePath": "Java/LeetCode/1688-count-of-matches-in-tournament/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1688-count-of-matches-in-tournament.java",
+          "path": "Java/LeetCode/1688-count-of-matches-in-tournament/1688-count-of-matches-in-tournament.java",
+          "sha": "d3c73e1485c37cedb30548d29ab42ef83a18de9e",
+          "lastSyncedAt": "2026-12-06T16:22:00.119Z"
+        }
+      ]
+    },
     {
       "frontendId": "2149",
       "title": "Rearrange Array Elements by Sign",
