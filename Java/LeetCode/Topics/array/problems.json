@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T16:18:46.599Z",
+  "updatedAt": "2026-12-06T16:19:33.692Z",
   "problems": [
     {
       "frontendId": "41",
@@ -283,7 +283,7 @@
           "filename": "3512-minimum-operations-to-make-array-sum-divisible-by-k.java",
           "path": "Java/LeetCode/3512-minimum-operations-to-make-array-sum-divisible-by-k/3512-minimum-operations-to-make-array-sum-divisible-by-k.java",
           "sha": "8eb8b793ce93ca74cb886462c35d397da553b278",
-          "lastSyncedAt": "2026-12-05T16:30:35.970Z"
+          "lastSyncedAt": "2026-12-06T16:19:33.692Z"
         }
       ]
     },
