@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-06T16:17:15.175Z",
+  "updatedAt": "2026-12-06T16:18:15.509Z",
   "problems": [
     {
       "frontendId": "6",
@@ -143,7 +143,7 @@
           "filename": "0796-rotate-string.java",
           "path": "Java/LeetCode/0796-rotate-string/0796-rotate-string.java",
           "sha": "4586130f0b6fd508ad800aa8424e71d99d9a32ef",
-          "lastSyncedAt": "2026-12-05T16:30:56.554Z"
+          "lastSyncedAt": "2026-12-06T16:18:15.509Z"
         }
       ]
     },
