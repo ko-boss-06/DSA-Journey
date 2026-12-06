@@ -5,8 +5,28 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-06T16:20:31.975Z",
+  "updatedAt": "2026-12-06T16:20:47.794Z",
   "problems": [
+    {
+      "frontendId": "7",
+      "title": "Reverse Integer",
+      "slug": "reverse-integer",
+      "problemName": "0007-reverse-integer",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/reverse-integer/",
+      "folderPath": "Java/LeetCode/0007-reverse-integer/",
+      "readmePath": "Java/LeetCode/0007-reverse-integer/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0007-reverse-integer.java",
+          "path": "Java/LeetCode/0007-reverse-integer/0007-reverse-integer.java",
+          "sha": "25abf10db194f88289fb4a158cd5978efefb069e",
+          "lastSyncedAt": "2026-12-06T16:20:47.794Z"
+        }
+      ]
+    },
     {
       "frontendId": "48",
       "title": "Rotate Image",
