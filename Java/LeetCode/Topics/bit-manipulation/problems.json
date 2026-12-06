@@ -5,7 +5,7 @@
     "name": "Bit Manipulation",
     "tagId": "19"
   },
-  "updatedAt": "2026-12-06T16:23:46.699Z",
+  "updatedAt": "2026-12-06T16:25:15.420Z",
   "problems": [
     {
       "frontendId": "137",
@@ -44,6 +44,26 @@
           "path": "Java/LeetCode/0231-power-of-two/0231-power-of-two.java",
           "sha": "aeaac1421e5ef7ef459092d66a92b7890fda3fdf",
           "lastSyncedAt": "2026-12-06T16:23:46.699Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1342",
+      "title": "Number of Steps to Reduce a Number to Zero",
+      "slug": "number-of-steps-to-reduce-a-number-to-zero",
+      "problemName": "1342-number-of-steps-to-reduce-a-number-to-zero",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/",
+      "folderPath": "Java/LeetCode/1342-number-of-steps-to-reduce-a-number-to-zero/",
+      "readmePath": "Java/LeetCode/1342-number-of-steps-to-reduce-a-number-to-zero/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1342-number-of-steps-to-reduce-a-number-to-zero.java",
+          "path": "Java/LeetCode/1342-number-of-steps-to-reduce-a-number-to-zero/1342-number-of-steps-to-reduce-a-number-to-zero.java",
+          "sha": "9b8699bf8e410a131eb8d90692e2cc92c3f9fb4f",
+          "lastSyncedAt": "2026-12-06T16:25:15.420Z"
         }
       ]
     }
