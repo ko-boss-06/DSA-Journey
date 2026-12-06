@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T16:21:22.373Z",
+  "updatedAt": "2026-12-06T16:21:37.926Z",
   "problems": [
     {
       "frontendId": "41",
@@ -264,6 +264,26 @@
           "path": "Java/LeetCode/2215-find-the-difference-of-two-arrays/2215-find-the-difference-of-two-arrays.java",
           "sha": "e0982de86ab8c8c51075be74a21823603886b095",
           "lastSyncedAt": "2026-12-06T16:17:21.823Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2549",
+      "title": "Count Distinct Numbers on Board",
+      "slug": "count-distinct-numbers-on-board",
+      "problemName": "2549-count-distinct-numbers-on-board",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-distinct-numbers-on-board/",
+      "folderPath": "Java/LeetCode/2549-count-distinct-numbers-on-board/",
+      "readmePath": "Java/LeetCode/2549-count-distinct-numbers-on-board/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2549-count-distinct-numbers-on-board.java",
+          "path": "Java/LeetCode/2549-count-distinct-numbers-on-board/2549-count-distinct-numbers-on-board.java",
+          "sha": "6d2eb7cdc1011640206d6cdea22d270f43500407",
+          "lastSyncedAt": "2026-12-06T16:21:37.926Z"
         }
       ]
     },
