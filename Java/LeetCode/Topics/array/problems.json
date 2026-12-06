@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T16:19:33.692Z",
+  "updatedAt": "2026-12-06T16:19:43.203Z",
   "problems": [
     {
       "frontendId": "41",
@@ -163,7 +163,7 @@
           "filename": "0209-minimum-size-subarray-sum.java",
           "path": "Java/LeetCode/0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.java",
           "sha": "eb67716e8e79417c6ae8986307e4b774461a0988",
-          "lastSyncedAt": "2026-12-05T16:30:46.802Z"
+          "lastSyncedAt": "2026-12-06T16:19:43.203Z"
         }
       ]
     },
