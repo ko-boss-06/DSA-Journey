@@ -5,8 +5,28 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-06T16:19:43.203Z",
+  "updatedAt": "2026-12-06T16:22:53.266Z",
   "problems": [
+    {
+      "frontendId": "35",
+      "title": "Search Insert Position",
+      "slug": "search-insert-position",
+      "problemName": "0035-search-insert-position",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/search-insert-position/",
+      "folderPath": "Java/LeetCode/0035-search-insert-position/",
+      "readmePath": "Java/LeetCode/0035-search-insert-position/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0035-search-insert-position.java",
+          "path": "Java/LeetCode/0035-search-insert-position/0035-search-insert-position.java",
+          "sha": "438d3aa0b5f59f27d7828eb1ebe6d114f99375a9",
+          "lastSyncedAt": "2026-12-06T16:22:53.266Z"
+        }
+      ]
+    },
     {
       "frontendId": "209",
       "title": "Minimum Size Subarray Sum",
