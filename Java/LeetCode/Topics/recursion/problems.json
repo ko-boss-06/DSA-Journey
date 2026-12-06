@@ -5,7 +5,7 @@
     "name": "Recursion",
     "tagId": "31"
   },
-  "updatedAt": "2026-12-05T16:28:31.745Z",
+  "updatedAt": "2026-12-06T16:14:48.810Z",
   "problems": [
     {
       "frontendId": "50",
@@ -23,7 +23,7 @@
           "filename": "0050-powx-n.java",
           "path": "Java/LeetCode/0050-powx-n/0050-powx-n.java",
           "sha": "a8062a8b233039eae11f5ae49a52f68c94bc2986",
-          "lastSyncedAt": "2026-12-05T16:28:31.745Z"
+          "lastSyncedAt": "2026-12-06T16:14:48.810Z"
         }
       ]
     }
