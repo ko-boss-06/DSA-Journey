@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-06T16:20:47.794Z",
+  "updatedAt": "2026-12-06T16:21:13.463Z",
   "problems": [
     {
       "frontendId": "7",
@@ -184,6 +184,26 @@
           "path": "Java/LeetCode/3736-minimum-moves-to-equal-array-elements-iii/3736-minimum-moves-to-equal-array-elements-iii.java",
           "sha": "bea0e09e849b3d13694c3b42041b165e56e99a43",
           "lastSyncedAt": "2026-12-06T16:20:00.612Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3783",
+      "title": "Mirror Distance of an Integer",
+      "slug": "mirror-distance-of-an-integer",
+      "problemName": "3783-mirror-distance-of-an-integer",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/mirror-distance-of-an-integer/",
+      "folderPath": "Java/LeetCode/3783-mirror-distance-of-an-integer/",
+      "readmePath": "Java/LeetCode/3783-mirror-distance-of-an-integer/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3783-mirror-distance-of-an-integer.java",
+          "path": "Java/LeetCode/3783-mirror-distance-of-an-integer/3783-mirror-distance-of-an-integer.java",
+          "sha": "0df2b63e4ff064ece34858637a4b551b4c205614",
+          "lastSyncedAt": "2026-12-06T16:21:13.463Z"
         }
       ]
     }
