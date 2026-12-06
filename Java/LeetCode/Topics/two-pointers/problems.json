@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-06T16:14:30.315Z",
+  "updatedAt": "2026-12-06T16:16:16.213Z",
   "problems": [
     {
       "frontendId": "28",
@@ -123,7 +123,7 @@
           "filename": "3884-first-matching-character-from-both-ends.java",
           "path": "Java/LeetCode/3884-first-matching-character-from-both-ends/3884-first-matching-character-from-both-ends.java",
           "sha": "d92ebea861c75b5bf8a07b5f70ed1fbf3135312c",
-          "lastSyncedAt": "2026-12-06T16:14:30.315Z"
+          "lastSyncedAt": "2026-12-06T16:16:16.213Z"
         }
       ]
     }
