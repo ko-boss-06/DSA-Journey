@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-06T16:19:28.896Z",
+  "updatedAt": "2026-12-06T16:23:05.444Z",
   "problems": [
     {
       "frontendId": "6",
@@ -164,6 +164,26 @@
           "path": "Java/LeetCode/2124-check-if-all-as-appears-before-all-bs/2124-check-if-all-as-appears-before-all-bs.java",
           "sha": "76f575a422fb3fc899604f93916650ced65fc85a",
           "lastSyncedAt": "2026-12-06T16:17:15.175Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2490",
+      "title": "Circular Sentence",
+      "slug": "circular-sentence",
+      "problemName": "2490-circular-sentence",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/circular-sentence/",
+      "folderPath": "Java/LeetCode/2490-circular-sentence/",
+      "readmePath": "Java/LeetCode/2490-circular-sentence/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2490-circular-sentence.java",
+          "path": "Java/LeetCode/2490-circular-sentence/2490-circular-sentence.java",
+          "sha": "d342a34ba146a89371160cfbba9488855c20c36a",
+          "lastSyncedAt": "2026-12-06T16:23:05.444Z"
         }
       ]
     },
