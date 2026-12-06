@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-06T16:22:18.402Z",
+  "updatedAt": "2026-12-06T16:51:02.163Z",
   "problems": [
     {
       "frontendId": "41",
@@ -44,6 +44,26 @@
           "path": "Java/LeetCode/0242-valid-anagram/0242-valid-anagram.java",
           "sha": "8ed7b56eeb57682a1a9f136c15eaf912e84eea70",
           "lastSyncedAt": "2026-12-06T16:18:25.751Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1832",
+      "title": "Check if the Sentence Is Pangram",
+      "slug": "check-if-the-sentence-is-pangram",
+      "problemName": "1832-check-if-the-sentence-is-pangram",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-the-sentence-is-pangram/",
+      "folderPath": "Java/LeetCode/1832-check-if-the-sentence-is-pangram/",
+      "readmePath": "Java/LeetCode/1832-check-if-the-sentence-is-pangram/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1832-check-if-the-sentence-is-pangram.java",
+          "path": "Java/LeetCode/1832-check-if-the-sentence-is-pangram/1832-check-if-the-sentence-is-pangram.java",
+          "sha": "4b6ec6004967a67dd47ecbae0671871180088ddb",
+          "lastSyncedAt": "2026-12-06T16:51:02.163Z"
         }
       ]
     },
