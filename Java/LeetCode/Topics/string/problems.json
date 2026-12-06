@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-06T16:14:57.147Z",
+  "updatedAt": "2026-12-06T16:15:16.583Z",
   "problems": [
     {
       "frontendId": "6",
@@ -163,7 +163,7 @@
           "filename": "2124-check-if-all-as-appears-before-all-bs.java",
           "path": "Java/LeetCode/2124-check-if-all-as-appears-before-all-bs/2124-check-if-all-as-appears-before-all-bs.java",
           "sha": "76f575a422fb3fc899604f93916650ced65fc85a",
-          "lastSyncedAt": "2026-12-05T16:24:40.809Z"
+          "lastSyncedAt": "2026-12-06T16:15:16.583Z"
         }
       ]
     },
