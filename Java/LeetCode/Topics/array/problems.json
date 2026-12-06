@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T16:20:31.975Z",
+  "updatedAt": "2026-12-06T16:21:01.941Z",
   "problems": [
     {
       "frontendId": "41",
@@ -264,6 +264,26 @@
           "path": "Java/LeetCode/2610-convert-an-array-into-a-2d-array-with-conditions/2610-convert-an-array-into-a-2d-array-with-conditions.java",
           "sha": "87a87ad24b90663d5937ffb68ae88c48a9306bfd",
           "lastSyncedAt": "2026-12-06T16:16:04.206Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2798",
+      "title": "Number of Employees Who Met the Target",
+      "slug": "number-of-employees-who-met-the-target",
+      "problemName": "2798-number-of-employees-who-met-the-target",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/number-of-employees-who-met-the-target/",
+      "folderPath": "Java/LeetCode/2798-number-of-employees-who-met-the-target/",
+      "readmePath": "Java/LeetCode/2798-number-of-employees-who-met-the-target/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2798-number-of-employees-who-met-the-target.java",
+          "path": "Java/LeetCode/2798-number-of-employees-who-met-the-target/2798-number-of-employees-who-met-the-target.java",
+          "sha": "29c22520361c105b38f41bda93f282e16c09e65c",
+          "lastSyncedAt": "2026-12-06T16:21:01.941Z"
         }
       ]
     },
