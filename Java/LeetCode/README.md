@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 25 | 13 | 11 | 1 |
+| 43 | 29 | 13 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 5 days | 25 |
+| 3 days | 9 days | 42 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-01 | 1 |
 | 2026-11-02 | 1 |
 | 2026-11-04 | 1 |
 | 2026-11-05 | 1 |
@@ -29,45 +28,51 @@ Contains topicwise list of solved problems.
 | 2026-11-25 | 1 |
 | 2026-12-04 | 1 |
 | 2026-12-05 | 1 |
+| 2026-12-06 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 14 | 56% |
-| String | 9 | 36% |
-| Math | 7 | 28% |
-| Two Pointers | 5 | 20% |
-| Hash Table | 4 | 16% |
-| Dynamic Programming | 2 | 8% |
-| Sorting | 2 | 8% |
-| String Matching | 2 | 8% |
-| Binary Search | 1 | 4% |
-| Bit Manipulation | 1 | 4% |
+| Array | 20 | 47% |
+| Math | 14 | 33% |
+| String | 14 | 33% |
+| Hash Table | 7 | 16% |
+| Two Pointers | 6 | 14% |
+| Simulation | 4 | 9% |
+| Bit Manipulation | 3 | 7% |
+| Bracket Sequences | 3 | 7% |
+| Stack | 3 | 7% |
+| Binary Search | 2 | 5% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 15 |
-| [Binary Search](Topics/binary-search/) | 1 |
-| [Bit Manipulation](Topics/bit-manipulation/) | 1 |
-| [boyer-moore-string-search-algorithm](Topics/boyer-moore-string-search-algorithm/) | 0 |
-| [Bracket Sequences](Topics/bracket-sequences/) | 1 |
+| [Array](Topics/array/) | 21 |
+| [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
+| [Binary Search](Topics/binary-search/) | 2 |
+| [Bit Manipulation](Topics/bit-manipulation/) | 3 |
+| [Boyer–Moore String-Search Algorithm](Topics/boyer-moore-string-search-algorithm/) | 1 |
+| [Bracket Sequences](Topics/bracket-sequences/) | 3 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
-| [Hash Table](Topics/hash-table/) | 4 |
+| [Enumeration](Topics/enumeration/) | 1 |
+| [Greedy](Topics/greedy/) | 1 |
+| [Hash Table](Topics/hash-table/) | 7 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Math](Topics/math/) | 8 |
+| [Math](Topics/math/) | 15 |
 | [Matrix](Topics/matrix/) | 1 |
+| [Number Theory](Topics/number-theory/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
-| [Recursion](Topics/recursion/) | 1 |
-| [Simulation](Topics/simulation/) | 1 |
+| [Recursion](Topics/recursion/) | 2 |
+| [Segment Tree](Topics/segment-tree/) | 1 |
+| [Simulation](Topics/simulation/) | 4 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 2 |
-| [Stack](Topics/stack/) | 1 |
-| [String](Topics/string/) | 9 |
+| [Stack](Topics/stack/) | 3 |
+| [String](Topics/string/) | 14 |
 | [String Matching](Topics/string-matching/) | 2 |
-| [Two Pointers](Topics/two-pointers/) | 6 |
+| [Two Pointers](Topics/two-pointers/) | 7 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
