@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "number-theory",
+    "name": "Number Theory",
+    "tagId": "61067"
+  },
+  "updatedAt": "2026-12-06T16:23:14.368Z",
+  "problems": [
+    {
+      "frontendId": "258",
+      "title": "Add Digits",
+      "slug": "add-digits",
+      "problemName": "0258-add-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-digits/",
+      "folderPath": "Java/LeetCode/0258-add-digits/",
+      "readmePath": "Java/LeetCode/0258-add-digits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0258-add-digits.java",
+          "path": "Java/LeetCode/0258-add-digits/0258-add-digits.java",
+          "sha": "3d77c190571c45f553dd46984746806ce396057b",
+          "lastSyncedAt": "2026-12-06T16:23:14.368Z"
+        }
+      ]
+    }
+  ]
+}
