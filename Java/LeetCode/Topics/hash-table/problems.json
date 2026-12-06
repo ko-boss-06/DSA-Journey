@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-06T16:16:53.864Z",
+  "updatedAt": "2026-12-06T16:17:21.823Z",
   "problems": [
     {
       "frontendId": "41",
@@ -63,7 +63,7 @@
           "filename": "2215-find-the-difference-of-two-arrays.java",
           "path": "Java/LeetCode/2215-find-the-difference-of-two-arrays/2215-find-the-difference-of-two-arrays.java",
           "sha": "e0982de86ab8c8c51075be74a21823603886b095",
-          "lastSyncedAt": "2026-12-05T16:28:56.001Z"
+          "lastSyncedAt": "2026-12-06T16:17:21.823Z"
         }
       ]
     },
