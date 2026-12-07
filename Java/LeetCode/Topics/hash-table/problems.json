@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-06T16:52:24.846Z",
+  "updatedAt": "2026-12-07T07:59:13.772Z",
   "problems": [
     {
       "frontendId": "41",
@@ -63,7 +63,7 @@
           "filename": "1832-check-if-the-sentence-is-pangram.java",
           "path": "Java/LeetCode/1832-check-if-the-sentence-is-pangram/1832-check-if-the-sentence-is-pangram.java",
           "sha": "4b6ec6004967a67dd47ecbae0671871180088ddb",
-          "lastSyncedAt": "2026-12-06T16:52:24.846Z"
+          "lastSyncedAt": "2026-12-07T07:59:13.772Z"
         }
       ]
     },
