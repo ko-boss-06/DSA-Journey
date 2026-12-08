@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-06T16:19:43.203Z",
+  "updatedAt": "2026-12-08T16:59:43.109Z",
   "problems": [
     {
       "frontendId": "209",
@@ -24,6 +24,26 @@
           "path": "Java/LeetCode/0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.java",
           "sha": "eb67716e8e79417c6ae8986307e4b774461a0988",
           "lastSyncedAt": "2026-12-06T16:19:43.203Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2256",
+      "title": "Minimum Average Difference",
+      "slug": "minimum-average-difference",
+      "problemName": "2256-minimum-average-difference",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-average-difference/",
+      "folderPath": "Java/LeetCode/2256-minimum-average-difference/",
+      "readmePath": "Java/LeetCode/2256-minimum-average-difference/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2256-minimum-average-difference.java",
+          "path": "Java/LeetCode/2256-minimum-average-difference/2256-minimum-average-difference.java",
+          "sha": "8d6ce2728db3f16f6115c87907d7c02d1b679ce9",
+          "lastSyncedAt": "2026-12-08T16:59:43.109Z"
         }
       ]
     }
