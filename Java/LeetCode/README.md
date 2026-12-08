@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 43 | 29 | 13 | 1 |
+| 44 | 29 | 14 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 3 days | 9 days | 42 |
+| 1 days | 9 days | 43 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-02 | 1 |
 | 2026-11-04 | 1 |
 | 2026-11-05 | 1 |
 | 2026-11-13 | 1 |
@@ -29,14 +28,15 @@ Contains topicwise list of solved problems.
 | 2026-12-04 | 1 |
 | 2026-12-05 | 1 |
 | 2026-12-06 | 1 |
+| 2026-12-08 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 20 | 47% |
-| Math | 14 | 33% |
-| String | 14 | 33% |
+| Array | 21 | 48% |
+| Math | 14 | 32% |
+| String | 14 | 32% |
 | Hash Table | 7 | 16% |
 | Two Pointers | 6 | 14% |
 | Simulation | 4 | 9% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 21 |
+| [Array](Topics/array/) | 22 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 3 |
@@ -64,7 +64,7 @@ Contains topicwise list of solved problems.
 | [Math](Topics/math/) | 15 |
 | [Matrix](Topics/matrix/) | 1 |
 | [Number Theory](Topics/number-theory/) | 1 |
-| [Prefix Sum](Topics/prefix-sum/) | 1 |
+| [Prefix Sum](Topics/prefix-sum/) | 2 |
 | [Recursion](Topics/recursion/) | 2 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Simulation](Topics/simulation/) | 4 |
