@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-06T16:23:33.260Z",
+  "updatedAt": "2026-12-08T16:59:43.109Z",
   "problems": [
     {
       "frontendId": "35",
@@ -284,6 +284,26 @@
           "path": "Java/LeetCode/2215-find-the-difference-of-two-arrays/2215-find-the-difference-of-two-arrays.java",
           "sha": "e0982de86ab8c8c51075be74a21823603886b095",
           "lastSyncedAt": "2026-12-06T16:17:21.823Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2256",
+      "title": "Minimum Average Difference",
+      "slug": "minimum-average-difference",
+      "problemName": "2256-minimum-average-difference",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/minimum-average-difference/",
+      "folderPath": "Java/LeetCode/2256-minimum-average-difference/",
+      "readmePath": "Java/LeetCode/2256-minimum-average-difference/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2256-minimum-average-difference.java",
+          "path": "Java/LeetCode/2256-minimum-average-difference/2256-minimum-average-difference.java",
+          "sha": "8d6ce2728db3f16f6115c87907d7c02d1b679ce9",
+          "lastSyncedAt": "2026-12-08T16:59:43.109Z"
         }
       ]
     },
