@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-08T17:02:04.569Z",
+  "updatedAt": "2026-12-09T17:53:37.369Z",
   "problems": [
     {
       "frontendId": "35",
@@ -244,6 +244,26 @@
           "path": "Java/LeetCode/0462-minimum-moves-to-equal-array-elements-ii/0462-minimum-moves-to-equal-array-elements-ii.java",
           "sha": "15efc93941ae025b13a5609caada9aef449385fa",
           "lastSyncedAt": "2026-12-06T16:20:09.734Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1572",
+      "title": "Matrix Diagonal Sum",
+      "slug": "matrix-diagonal-sum",
+      "problemName": "1572-matrix-diagonal-sum",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/matrix-diagonal-sum/",
+      "folderPath": "Java/LeetCode/1572-matrix-diagonal-sum/",
+      "readmePath": "Java/LeetCode/1572-matrix-diagonal-sum/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1572-matrix-diagonal-sum.java",
+          "path": "Java/LeetCode/1572-matrix-diagonal-sum/1572-matrix-diagonal-sum.java",
+          "sha": "2e3082e95116fc56cbe5a3b6ca09e09fad497ec8",
+          "lastSyncedAt": "2026-12-09T17:53:37.369Z"
         }
       ]
     },
