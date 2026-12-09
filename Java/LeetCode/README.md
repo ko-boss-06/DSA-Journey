@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 44 | 29 | 14 | 1 |
+| 45 | 30 | 14 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 9 days | 43 |
+| 2 days | 9 days | 44 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-04 | 1 |
 | 2026-11-05 | 1 |
 | 2026-11-13 | 1 |
 | 2026-11-14 | 1 |
@@ -29,27 +28,28 @@ Contains topicwise list of solved problems.
 | 2026-12-05 | 1 |
 | 2026-12-06 | 1 |
 | 2026-12-08 | 1 |
+| 2026-12-09 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 21 | 48% |
-| Math | 14 | 32% |
-| String | 14 | 32% |
+| Array | 22 | 49% |
+| Math | 14 | 31% |
+| String | 14 | 31% |
 | Hash Table | 7 | 16% |
-| Two Pointers | 6 | 14% |
+| Two Pointers | 6 | 13% |
 | Simulation | 4 | 9% |
 | Bit Manipulation | 3 | 7% |
 | Bracket Sequences | 3 | 7% |
 | Stack | 3 | 7% |
-| Binary Search | 2 | 5% |
+| Binary Search | 2 | 4% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 22 |
+| [Array](Topics/array/) | 23 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 3 |
@@ -62,7 +62,7 @@ Contains topicwise list of solved problems.
 | [Hash Table](Topics/hash-table/) | 7 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Math](Topics/math/) | 15 |
-| [Matrix](Topics/matrix/) | 1 |
+| [Matrix](Topics/matrix/) | 2 |
 | [Number Theory](Topics/number-theory/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 2 |
 | [Recursion](Topics/recursion/) | 2 |
