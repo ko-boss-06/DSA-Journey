@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 45 | 30 | 14 | 1 |
+| 46 | 30 | 15 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 9 days | 44 |
+| 3 days | 9 days | 45 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-05 | 1 |
 | 2026-11-13 | 1 |
 | 2026-11-14 | 1 |
 | 2026-11-18 | 1 |
@@ -29,17 +28,18 @@ Contains topicwise list of solved problems.
 | 2026-12-06 | 1 |
 | 2026-12-08 | 1 |
 | 2026-12-09 | 1 |
+| 2026-12-10 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 22 | 49% |
-| Math | 14 | 31% |
-| String | 14 | 31% |
-| Hash Table | 7 | 16% |
+| Array | 23 | 50% |
+| Math | 14 | 30% |
+| String | 14 | 30% |
+| Hash Table | 8 | 17% |
 | Two Pointers | 6 | 13% |
-| Simulation | 4 | 9% |
+| Simulation | 5 | 11% |
 | Bit Manipulation | 3 | 7% |
 | Bracket Sequences | 3 | 7% |
 | Stack | 3 | 7% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 23 |
+| [Array](Topics/array/) | 24 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 3 |
@@ -59,7 +59,7 @@ Contains topicwise list of solved problems.
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
 | [Enumeration](Topics/enumeration/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 7 |
+| [Hash Table](Topics/hash-table/) | 8 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Math](Topics/math/) | 15 |
 | [Matrix](Topics/matrix/) | 2 |
@@ -67,7 +67,7 @@ Contains topicwise list of solved problems.
 | [Prefix Sum](Topics/prefix-sum/) | 2 |
 | [Recursion](Topics/recursion/) | 2 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
-| [Simulation](Topics/simulation/) | 4 |
+| [Simulation](Topics/simulation/) | 5 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 2 |
 | [Stack](Topics/stack/) | 3 |
