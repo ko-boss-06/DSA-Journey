@@ -5,7 +5,7 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-10T17:04:31.028Z",
+  "updatedAt": "2026-12-11T15:14:25.665Z",
   "problems": [
     {
       "frontendId": "258",
@@ -84,6 +84,26 @@
           "path": "Java/LeetCode/2295-replace-elements-in-an-array/2295-replace-elements-in-an-array.java",
           "sha": "06a3180cfc244ed856c22268936f57a6a7c942b7",
           "lastSyncedAt": "2026-12-10T17:04:31.028Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2482",
+      "title": "Difference Between Ones and Zeros in Row and Column",
+      "slug": "difference-between-ones-and-zeros-in-row-and-column",
+      "problemName": "2482-difference-between-ones-and-zeros-in-row-and-column",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/difference-between-ones-and-zeros-in-row-and-column/",
+      "folderPath": "Java/LeetCode/2482-difference-between-ones-and-zeros-in-row-and-column/",
+      "readmePath": "Java/LeetCode/2482-difference-between-ones-and-zeros-in-row-and-column/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2482-difference-between-ones-and-zeros-in-row-and-column.java",
+          "path": "Java/LeetCode/2482-difference-between-ones-and-zeros-in-row-and-column/2482-difference-between-ones-and-zeros-in-row-and-column.java",
+          "sha": "0a6738d8b2fe5b7ed9509f052b09c9edfe2bbd7e",
+          "lastSyncedAt": "2026-12-11T15:14:25.665Z"
         }
       ]
     },
