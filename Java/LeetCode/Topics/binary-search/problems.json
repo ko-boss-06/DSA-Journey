@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-06T16:22:53.266Z",
+  "updatedAt": "2026-12-12T16:38:42.227Z",
   "problems": [
     {
       "frontendId": "35",
@@ -44,6 +44,26 @@
           "path": "Java/LeetCode/0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.java",
           "sha": "eb67716e8e79417c6ae8986307e4b774461a0988",
           "lastSyncedAt": "2026-12-06T16:19:43.203Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "704",
+      "title": "Binary Search",
+      "slug": "binary-search",
+      "problemName": "0704-binary-search",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-search/",
+      "folderPath": "Java/LeetCode/0704-binary-search/",
+      "readmePath": "Java/LeetCode/0704-binary-search/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0704-binary-search.java",
+          "path": "Java/LeetCode/0704-binary-search/0704-binary-search.java",
+          "sha": "414b8492a35ada87ee4e95e556493cb42900c891",
+          "lastSyncedAt": "2026-12-12T16:38:42.227Z"
         }
       ]
     }
