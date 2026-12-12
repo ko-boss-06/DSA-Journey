@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-11T15:22:12.630Z",
+  "updatedAt": "2026-12-12T16:38:42.227Z",
   "problems": [
     {
       "frontendId": "35",
@@ -244,6 +244,26 @@
           "path": "Java/LeetCode/0462-minimum-moves-to-equal-array-elements-ii/0462-minimum-moves-to-equal-array-elements-ii.java",
           "sha": "15efc93941ae025b13a5609caada9aef449385fa",
           "lastSyncedAt": "2026-12-06T16:20:09.734Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "704",
+      "title": "Binary Search",
+      "slug": "binary-search",
+      "problemName": "0704-binary-search",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/binary-search/",
+      "folderPath": "Java/LeetCode/0704-binary-search/",
+      "readmePath": "Java/LeetCode/0704-binary-search/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0704-binary-search.java",
+          "path": "Java/LeetCode/0704-binary-search/0704-binary-search.java",
+          "sha": "414b8492a35ada87ee4e95e556493cb42900c891",
+          "lastSyncedAt": "2026-12-12T16:38:42.227Z"
         }
       ]
     },
