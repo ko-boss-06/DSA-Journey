@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-06T16:25:15.420Z",
+  "updatedAt": "2026-12-14T13:54:44.646Z",
   "problems": [
     {
       "frontendId": "7",
@@ -264,6 +264,26 @@
           "path": "Java/LeetCode/3512-minimum-operations-to-make-array-sum-divisible-by-k/3512-minimum-operations-to-make-array-sum-divisible-by-k.java",
           "sha": "8eb8b793ce93ca74cb886462c35d397da553b278",
           "lastSyncedAt": "2026-12-06T16:19:33.692Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3658",
+      "title": "GCD of Odd and Even Sums",
+      "slug": "gcd-of-odd-and-even-sums",
+      "problemName": "3658-gcd-of-odd-and-even-sums",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/gcd-of-odd-and-even-sums/",
+      "folderPath": "Java/LeetCode/3658-gcd-of-odd-and-even-sums/",
+      "readmePath": "Java/LeetCode/3658-gcd-of-odd-and-even-sums/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3658-gcd-of-odd-and-even-sums.java",
+          "path": "Java/LeetCode/3658-gcd-of-odd-and-even-sums/3658-gcd-of-odd-and-even-sums.java",
+          "sha": "0c61b83c43785648e236210df2e8523ad533f967",
+          "lastSyncedAt": "2026-12-14T13:54:44.646Z"
         }
       ]
     },
