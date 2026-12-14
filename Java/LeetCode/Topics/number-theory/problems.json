@@ -5,7 +5,7 @@
     "name": "Number Theory",
     "tagId": "61067"
   },
-  "updatedAt": "2026-12-14T13:59:28.084Z",
+  "updatedAt": "2026-12-14T14:10:17.923Z",
   "problems": [
     {
       "frontendId": "258",
@@ -43,7 +43,7 @@
           "filename": "3658-gcd-of-odd-and-even-sums.java",
           "path": "Java/LeetCode/3658-gcd-of-odd-and-even-sums/3658-gcd-of-odd-and-even-sums.java",
           "sha": "0c61b83c43785648e236210df2e8523ad533f967",
-          "lastSyncedAt": "2026-12-14T13:59:28.084Z"
+          "lastSyncedAt": "2026-12-14T14:10:17.923Z"
         }
       ]
     }
