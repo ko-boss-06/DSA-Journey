@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 49 | 32 | 16 | 1 |
+| 50 | 33 | 16 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 6 days | 9 days | 48 |
+| 7 days | 9 days | 49 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-19 | 1 |
 | 2026-11-20 | 1 |
 | 2026-11-21 | 1 |
 | 2026-11-22 | 1 |
@@ -29,14 +28,15 @@ Contains topicwise list of solved problems.
 | 2026-12-11 | 1 |
 | 2026-12-12 | 1 |
 | 2026-12-13 | 1 |
+| 2026-12-14 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 25 | 51% |
-| String | 15 | 31% |
-| Math | 14 | 29% |
+| Array | 25 | 50% |
+| Math | 15 | 30% |
+| String | 15 | 30% |
 | Hash Table | 8 | 16% |
 | Simulation | 6 | 12% |
 | Two Pointers | 6 | 12% |
@@ -61,9 +61,9 @@ Contains topicwise list of solved problems.
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 8 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Math](Topics/math/) | 15 |
+| [Math](Topics/math/) | 16 |
 | [Matrix](Topics/matrix/) | 3 |
-| [Number Theory](Topics/number-theory/) | 1 |
+| [Number Theory](Topics/number-theory/) | 2 |
 | [Prefix Sum](Topics/prefix-sum/) | 2 |
 | [Recursion](Topics/recursion/) | 2 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
