@@ -5,7 +5,7 @@
     "name": "Number Theory",
     "tagId": "61067"
   },
-  "updatedAt": "2026-12-14T14:10:17.923Z",
+  "updatedAt": "2026-12-16T16:15:43.978Z",
   "problems": [
     {
       "frontendId": "258",
@@ -24,6 +24,26 @@
           "path": "Java/LeetCode/0258-add-digits/0258-add-digits.java",
           "sha": "3d77c190571c45f553dd46984746806ce396057b",
           "lastSyncedAt": "2026-12-06T16:23:14.368Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "2221",
+      "title": "Find Triangular Sum of an Array",
+      "slug": "find-triangular-sum-of-an-array",
+      "problemName": "2221-find-triangular-sum-of-an-array",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/find-triangular-sum-of-an-array/",
+      "folderPath": "Java/LeetCode/2221-find-triangular-sum-of-an-array/",
+      "readmePath": "Java/LeetCode/2221-find-triangular-sum-of-an-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "2221-find-triangular-sum-of-an-array.java",
+          "path": "Java/LeetCode/2221-find-triangular-sum-of-an-array/2221-find-triangular-sum-of-an-array.java",
+          "sha": "db943c449ddd562b774c3fc852e3269efe1a9d2d",
+          "lastSyncedAt": "2026-12-16T16:15:43.978Z"
         }
       ]
     },
