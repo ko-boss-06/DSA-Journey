@@ -5,7 +5,7 @@
     "name": "Number Theory",
     "tagId": "61067"
   },
-  "updatedAt": "2026-12-16T16:15:43.978Z",
+  "updatedAt": "2026-12-16T16:37:02.376Z",
   "problems": [
     {
       "frontendId": "258",
@@ -64,6 +64,26 @@
           "path": "Java/LeetCode/3658-gcd-of-odd-and-even-sums/3658-gcd-of-odd-and-even-sums.java",
           "sha": "0c61b83c43785648e236210df2e8523ad533f967",
           "lastSyncedAt": "2026-12-14T14:10:17.923Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3918",
+      "title": "Sum of Primes Between Number and Its Reverse",
+      "slug": "sum-of-primes-between-number-and-its-reverse",
+      "problemName": "3918-sum-of-primes-between-number-and-its-reverse",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-primes-between-number-and-its-reverse/",
+      "folderPath": "Java/LeetCode/3918-sum-of-primes-between-number-and-its-reverse/",
+      "readmePath": "Java/LeetCode/3918-sum-of-primes-between-number-and-its-reverse/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3918-sum-of-primes-between-number-and-its-reverse.java",
+          "path": "Java/LeetCode/3918-sum-of-primes-between-number-and-its-reverse/3918-sum-of-primes-between-number-and-its-reverse.java",
+          "sha": "85aa08d060cef6890328d2aac75a16c707851011",
+          "lastSyncedAt": "2026-12-16T16:37:02.376Z"
         }
       ]
     }
