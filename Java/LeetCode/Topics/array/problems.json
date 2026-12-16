@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T16:15:43.978Z",
+  "updatedAt": "2026-12-16T16:21:18.603Z",
   "problems": [
     {
       "frontendId": "35",
@@ -343,7 +343,7 @@
           "filename": "2221-find-triangular-sum-of-an-array.java",
           "path": "Java/LeetCode/2221-find-triangular-sum-of-an-array/2221-find-triangular-sum-of-an-array.java",
           "sha": "db943c449ddd562b774c3fc852e3269efe1a9d2d",
-          "lastSyncedAt": "2026-12-16T16:15:43.978Z"
+          "lastSyncedAt": "2026-12-16T16:21:18.603Z"
         }
       ]
     },
