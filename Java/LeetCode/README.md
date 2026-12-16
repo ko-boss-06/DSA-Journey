@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 51 | 33 | 17 | 1 |
+| 52 | 33 | 18 | 1 |
 
 ## Activity
 
@@ -28,22 +28,22 @@ Contains topicwise list of solved problems.
 | 2026-12-12 | 1 |
 | 2026-12-13 | 1 |
 | 2026-12-14 | 1 |
-| 2026-12-16 | 1 |
+| 2026-12-16 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 26 | 51% |
-| Math | 16 | 31% |
+| Array | 26 | 50% |
+| Math | 17 | 33% |
 | String | 15 | 29% |
-| Hash Table | 8 | 16% |
-| Simulation | 7 | 14% |
+| Hash Table | 8 | 15% |
+| Simulation | 7 | 13% |
 | Two Pointers | 6 | 12% |
+| Number Theory | 4 | 8% |
 | Binary Search | 3 | 6% |
 | Bit Manipulation | 3 | 6% |
 | Bracket Sequences | 3 | 6% |
-| Matrix | 3 | 6% |
 
 ## Topics
 
@@ -62,9 +62,9 @@ Contains topicwise list of solved problems.
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 8 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Math](Topics/math/) | 17 |
+| [Math](Topics/math/) | 18 |
 | [Matrix](Topics/matrix/) | 3 |
-| [Number Theory](Topics/number-theory/) | 3 |
+| [Number Theory](Topics/number-theory/) | 4 |
 | [Prefix Sum](Topics/prefix-sum/) | 2 |
 | [Recursion](Topics/recursion/) | 2 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
