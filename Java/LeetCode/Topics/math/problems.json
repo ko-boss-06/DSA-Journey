@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-16T16:21:18.603Z",
+  "updatedAt": "2026-12-16T16:37:02.376Z",
   "problems": [
     {
       "frontendId": "7",
@@ -344,6 +344,26 @@
           "path": "Java/LeetCode/3783-mirror-distance-of-an-integer/3783-mirror-distance-of-an-integer.java",
           "sha": "0df2b63e4ff064ece34858637a4b551b4c205614",
           "lastSyncedAt": "2026-12-06T16:21:13.463Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3918",
+      "title": "Sum of Primes Between Number and Its Reverse",
+      "slug": "sum-of-primes-between-number-and-its-reverse",
+      "problemName": "3918-sum-of-primes-between-number-and-its-reverse",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/sum-of-primes-between-number-and-its-reverse/",
+      "folderPath": "Java/LeetCode/3918-sum-of-primes-between-number-and-its-reverse/",
+      "readmePath": "Java/LeetCode/3918-sum-of-primes-between-number-and-its-reverse/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3918-sum-of-primes-between-number-and-its-reverse.java",
+          "path": "Java/LeetCode/3918-sum-of-primes-between-number-and-its-reverse/3918-sum-of-primes-between-number-and-its-reverse.java",
+          "sha": "85aa08d060cef6890328d2aac75a16c707851011",
+          "lastSyncedAt": "2026-12-16T16:37:02.376Z"
         }
       ]
     }
