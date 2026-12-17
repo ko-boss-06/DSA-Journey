@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-16T16:21:18.603Z",
+  "updatedAt": "2026-12-17T18:22:43.628Z",
   "problems": [
     {
       "frontendId": "35",
@@ -264,6 +264,26 @@
           "path": "Java/LeetCode/0704-binary-search/0704-binary-search.java",
           "sha": "414b8492a35ada87ee4e95e556493cb42900c891",
           "lastSyncedAt": "2026-12-12T16:38:42.227Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1299",
+      "title": "Replace Elements with Greatest Element on Right Side",
+      "slug": "replace-elements-with-greatest-element-on-right-side",
+      "problemName": "1299-replace-elements-with-greatest-element-on-right-side",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/replace-elements-with-greatest-element-on-right-side/",
+      "folderPath": "Java/LeetCode/1299-replace-elements-with-greatest-element-on-right-side/",
+      "readmePath": "Java/LeetCode/1299-replace-elements-with-greatest-element-on-right-side/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1299-replace-elements-with-greatest-element-on-right-side.java",
+          "path": "Java/LeetCode/1299-replace-elements-with-greatest-element-on-right-side/1299-replace-elements-with-greatest-element-on-right-side.java",
+          "sha": "13b13a482507f4abe2fecb1a691ca1897b758e1c",
+          "lastSyncedAt": "2026-12-17T18:22:43.628Z"
         }
       ]
     },
