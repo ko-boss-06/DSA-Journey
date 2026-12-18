@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-17T18:26:03.514Z",
+  "updatedAt": "2026-12-18T16:38:22.579Z",
   "problems": [
     {
       "frontendId": "35",
@@ -244,6 +244,26 @@
           "path": "Java/LeetCode/0462-minimum-moves-to-equal-array-elements-ii/0462-minimum-moves-to-equal-array-elements-ii.java",
           "sha": "15efc93941ae025b13a5609caada9aef449385fa",
           "lastSyncedAt": "2026-12-06T16:20:09.734Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "605",
+      "title": "Can Place Flowers",
+      "slug": "can-place-flowers",
+      "problemName": "0605-can-place-flowers",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/can-place-flowers/",
+      "folderPath": "Java/LeetCode/0605-can-place-flowers/",
+      "readmePath": "Java/LeetCode/0605-can-place-flowers/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0605-can-place-flowers.java",
+          "path": "Java/LeetCode/0605-can-place-flowers/0605-can-place-flowers.java",
+          "sha": "1bd9b6d0ca5c5e0a2e5a018067f1d70179ff92ce",
+          "lastSyncedAt": "2026-12-18T16:38:22.579Z"
         }
       ]
     },
