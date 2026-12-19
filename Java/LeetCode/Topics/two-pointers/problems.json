@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-06T16:21:22.373Z",
+  "updatedAt": "2026-12-19T16:53:25.502Z",
   "problems": [
     {
       "frontendId": "28",
@@ -104,6 +104,26 @@
           "path": "Java/LeetCode/0344-reverse-string/0344-reverse-string.java",
           "sha": "e2fb8e20a6f8aa3b8d754cd75b6e326b2520b47d",
           "lastSyncedAt": "2026-12-06T16:18:38.591Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1961",
+      "title": "Check If String Is a Prefix of Array",
+      "slug": "check-if-string-is-a-prefix-of-array",
+      "problemName": "1961-check-if-string-is-a-prefix-of-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/",
+      "folderPath": "Java/LeetCode/1961-check-if-string-is-a-prefix-of-array/",
+      "readmePath": "Java/LeetCode/1961-check-if-string-is-a-prefix-of-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1961-check-if-string-is-a-prefix-of-array.java",
+          "path": "Java/LeetCode/1961-check-if-string-is-a-prefix-of-array/1961-check-if-string-is-a-prefix-of-array.java",
+          "sha": "0c8b10ed835e65f0ceace936cae581056d2fd1e8",
+          "lastSyncedAt": "2026-12-19T16:53:25.502Z"
         }
       ]
     },
