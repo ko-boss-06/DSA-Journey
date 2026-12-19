@@ -5,18 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 53 | 34 | 18 | 1 |
+| 55 | 36 | 18 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 9 days | 51 |
+| 4 days | 9 days | 53 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-11-22 | 1 |
-| 2026-11-25 | 1 |
 | 2026-12-04 | 1 |
 | 2026-12-05 | 1 |
 | 2026-12-06 | 1 |
@@ -29,27 +27,29 @@ Contains topicwise list of solved problems.
 | 2026-12-14 | 1 |
 | 2026-12-16 | 2 |
 | 2026-12-17 | 1 |
+| 2026-12-18 | 1 |
+| 2026-12-19 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 27 | 51% |
-| Math | 17 | 32% |
-| String | 15 | 28% |
+| Array | 29 | 53% |
+| Math | 17 | 31% |
+| String | 16 | 29% |
 | Hash Table | 8 | 15% |
 | Simulation | 7 | 13% |
-| Two Pointers | 6 | 11% |
-| Number Theory | 4 | 8% |
-| Binary Search | 3 | 6% |
-| Bit Manipulation | 3 | 6% |
-| Bracket Sequences | 3 | 6% |
+| Two Pointers | 7 | 13% |
+| Number Theory | 4 | 7% |
+| Binary Search | 3 | 5% |
+| Bit Manipulation | 3 | 5% |
+| Bracket Sequences | 3 | 5% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 28 |
+| [Array](Topics/array/) | 30 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 3 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 3 |
@@ -59,7 +59,7 @@ Contains topicwise list of solved problems.
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
 | [Enumeration](Topics/enumeration/) | 1 |
-| [Greedy](Topics/greedy/) | 1 |
+| [Greedy](Topics/greedy/) | 2 |
 | [Hash Table](Topics/hash-table/) | 8 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
 | [Math](Topics/math/) | 18 |
@@ -72,8 +72,8 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 2 |
 | [Stack](Topics/stack/) | 3 |
-| [String](Topics/string/) | 15 |
+| [String](Topics/string/) | 16 |
 | [String Matching](Topics/string-matching/) | 2 |
-| [Two Pointers](Topics/two-pointers/) | 7 |
+| [Two Pointers](Topics/two-pointers/) | 8 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
