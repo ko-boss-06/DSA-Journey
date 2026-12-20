@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-20T13:43:31.211Z",
+  "updatedAt": "2026-12-20T13:54:58.980Z",
   "problems": [
     {
       "frontendId": "28",
@@ -64,6 +64,14 @@
           "path": "Java/LeetCode/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.java",
           "sha": "69a963cb07bd9f391df6cceadbb7776baa56d77d",
           "lastSyncedAt": "2026-12-20T13:43:31.211Z"
+        },
+        {
+          "language": "JavaScript",
+          "extension": ".js",
+          "filename": "0167-two-sum-ii-input-array-is-sorted.js",
+          "path": "Java/LeetCode/0167-two-sum-ii-input-array-is-sorted/0167-two-sum-ii-input-array-is-sorted.js",
+          "sha": "3e828953af2b57cfec61c6c5b77f3bd2eeb9b014",
+          "lastSyncedAt": "2026-12-20T13:54:58.980Z"
         }
       ]
     },
