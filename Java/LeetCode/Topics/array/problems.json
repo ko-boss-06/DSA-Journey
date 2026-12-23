@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-23T13:09:32.213Z",
+  "updatedAt": "2026-12-23T16:38:38.400Z",
   "problems": [
     {
       "frontendId": "35",
@@ -272,6 +272,26 @@
           "path": "Java/LeetCode/0219-contains-duplicate-ii/0219-contains-duplicate-ii.java",
           "sha": "4df38430b891a9930fa3c918beca655c9a92d080",
           "lastSyncedAt": "2026-12-22T16:35:38.260Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "238",
+      "title": "Product of Array Except Self",
+      "slug": "product-of-array-except-self",
+      "problemName": "0238-product-of-array-except-self",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/product-of-array-except-self/",
+      "folderPath": "Java/LeetCode/0238-product-of-array-except-self/",
+      "readmePath": "Java/LeetCode/0238-product-of-array-except-self/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0238-product-of-array-except-self.java",
+          "path": "Java/LeetCode/0238-product-of-array-except-self/0238-product-of-array-except-self.java",
+          "sha": "b75ccd511341e7681c4e87c2d4ba3eae21d5f81f",
+          "lastSyncedAt": "2026-12-23T16:38:38.400Z"
         }
       ]
     },
