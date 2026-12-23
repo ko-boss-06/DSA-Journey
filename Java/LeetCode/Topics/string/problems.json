@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-19T16:53:25.502Z",
+  "updatedAt": "2026-12-23T12:47:32.139Z",
   "problems": [
     {
       "frontendId": "6",
@@ -64,6 +64,26 @@
           "path": "Java/LeetCode/0028-find-the-index-of-the-first-occurrence-in-a-string/0028-find-the-index-of-the-first-occurrence-in-a-string.java",
           "sha": "d03d04450066eedb048714ca31a3af296493e0ef",
           "lastSyncedAt": "2026-12-06T16:19:06.837Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "49",
+      "title": "Group Anagrams",
+      "slug": "group-anagrams",
+      "problemName": "0049-group-anagrams",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/group-anagrams/",
+      "folderPath": "Java/LeetCode/0049-group-anagrams/",
+      "readmePath": "Java/LeetCode/0049-group-anagrams/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0049-group-anagrams.java",
+          "path": "Java/LeetCode/0049-group-anagrams/0049-group-anagrams.java",
+          "sha": "88f3482cb2d6da71aacad8d54cd6242157e707e3",
+          "lastSyncedAt": "2026-12-23T12:47:32.139Z"
         }
       ]
     },
