@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 59 | 38 | 20 | 1 |
+| 60 | 38 | 21 | 1 |
 
 ## Activity
 
@@ -28,17 +28,17 @@ Contains topicwise list of solved problems.
 | 2026-12-20 | 1 |
 | 2026-12-21 | 1 |
 | 2026-12-22 | 1 |
-| 2026-12-23 | 1 |
+| 2026-12-23 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 33 | 56% |
-| Math | 18 | 31% |
-| String | 17 | 29% |
+| Array | 34 | 57% |
+| Math | 18 | 30% |
+| String | 17 | 28% |
 | Hash Table | 10 | 17% |
-| Two Pointers | 8 | 14% |
+| Two Pointers | 8 | 13% |
 | Simulation | 7 | 12% |
 | Binary Search | 4 | 7% |
 | Number Theory | 4 | 7% |
@@ -49,7 +49,7 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 34 |
+| [Array](Topics/array/) | 35 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 1 |
 | [Binary Search](Topics/binary-search/) | 4 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 3 |
@@ -65,7 +65,7 @@ Contains topicwise list of solved problems.
 | [Math](Topics/math/) | 19 |
 | [Matrix](Topics/matrix/) | 3 |
 | [Number Theory](Topics/number-theory/) | 4 |
-| [Prefix Sum](Topics/prefix-sum/) | 2 |
+| [Prefix Sum](Topics/prefix-sum/) | 3 |
 | [Recursion](Topics/recursion/) | 2 |
 | [Segment Tree](Topics/segment-tree/) | 1 |
 | [Simulation](Topics/simulation/) | 7 |
