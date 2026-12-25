@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-23T13:09:32.213Z",
+  "updatedAt": "2026-12-25T10:19:32.823Z",
   "problems": [
     {
       "frontendId": "6",
@@ -224,6 +224,26 @@
           "path": "Java/LeetCode/1678-goal-parser-interpretation/1678-goal-parser-interpretation.java",
           "sha": "5ebc4ab264897b76bed2ef7dd0f2f4db37b5f79f",
           "lastSyncedAt": "2026-12-06T16:24:45.927Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1768",
+      "title": "Merge Strings Alternately",
+      "slug": "merge-strings-alternately",
+      "problemName": "1768-merge-strings-alternately",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/merge-strings-alternately/",
+      "folderPath": "Java/LeetCode/1768-merge-strings-alternately/",
+      "readmePath": "Java/LeetCode/1768-merge-strings-alternately/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1768-merge-strings-alternately.java",
+          "path": "Java/LeetCode/1768-merge-strings-alternately/1768-merge-strings-alternately.java",
+          "sha": "1be61234e8326921d6f0b0a46b5016c13dcef6f6",
+          "lastSyncedAt": "2026-12-25T10:19:32.823Z"
         }
       ]
     },
