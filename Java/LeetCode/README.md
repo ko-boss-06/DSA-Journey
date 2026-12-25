@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 61 | 39 | 21 | 1 |
+| 62 | 40 | 21 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 9 days | 9 days | 58 |
+| 10 days | 10 days | 59 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-10 | 1 |
 | 2026-12-11 | 1 |
 | 2026-12-12 | 1 |
 | 2026-12-13 | 1 |
@@ -29,20 +28,21 @@ Contains topicwise list of solved problems.
 | 2026-12-22 | 1 |
 | 2026-12-23 | 2 |
 | 2026-12-24 | 1 |
+| 2026-12-25 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 35 | 57% |
-| Math | 18 | 30% |
-| String | 17 | 28% |
+| Array | 35 | 56% |
+| Math | 18 | 29% |
+| String | 18 | 29% |
 | Hash Table | 10 | 16% |
-| Two Pointers | 9 | 15% |
+| Two Pointers | 10 | 16% |
 | Simulation | 7 | 11% |
-| Binary Search | 4 | 7% |
-| Number Theory | 4 | 7% |
-| Sorting | 4 | 7% |
+| Binary Search | 4 | 6% |
+| Number Theory | 4 | 6% |
+| Sorting | 4 | 6% |
 | Bit Manipulation | 3 | 5% |
 
 ## Topics
@@ -72,8 +72,8 @@ Contains topicwise list of solved problems.
 | [Sliding Window](Topics/sliding-window/) | 2 |
 | [Sorting](Topics/sorting/) | 4 |
 | [Stack](Topics/stack/) | 3 |
-| [String](Topics/string/) | 17 |
+| [String](Topics/string/) | 18 |
 | [String Matching](Topics/string-matching/) | 2 |
-| [Two Pointers](Topics/two-pointers/) | 10 |
+| [Two Pointers](Topics/two-pointers/) | 11 |
 | [Z Algorithm](Topics/z-algorithm/) | 1 |
 <!---LeetHub Summary End-->
