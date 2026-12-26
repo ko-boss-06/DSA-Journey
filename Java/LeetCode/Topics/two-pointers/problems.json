@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2026-12-26T05:28:23.655Z",
+  "updatedAt": "2026-12-26T05:38:24.982Z",
   "problems": [
     {
       "frontendId": "28",
@@ -171,7 +171,7 @@
           "filename": "0345-reverse-vowels-of-a-string.java",
           "path": "Java/LeetCode/0345-reverse-vowels-of-a-string/0345-reverse-vowels-of-a-string.java",
           "sha": "c562d8108b538b6533552a9a0e7d74392b821cd2",
-          "lastSyncedAt": "2026-12-26T05:28:23.655Z"
+          "lastSyncedAt": "2026-12-26T05:38:24.982Z"
         }
       ]
     },
