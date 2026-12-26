@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-26T05:49:06.909Z",
+  "updatedAt": "2026-12-26T05:51:37.901Z",
   "problems": [
     {
       "frontendId": "35",
@@ -451,7 +451,7 @@
           "filename": "1431-kids-with-the-greatest-number-of-candies.java",
           "path": "Java/LeetCode/1431-kids-with-the-greatest-number-of-candies/1431-kids-with-the-greatest-number-of-candies.java",
           "sha": "1772bb4b889260147d0115d4db007eba66ae0356",
-          "lastSyncedAt": "2026-12-26T05:49:06.909Z"
+          "lastSyncedAt": "2026-12-26T05:51:37.901Z"
         }
       ]
     },
