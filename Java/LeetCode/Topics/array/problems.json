@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-24T16:13:17.220Z",
+  "updatedAt": "2026-12-26T05:47:30.231Z",
   "problems": [
     {
       "frontendId": "35",
@@ -432,6 +432,26 @@
           "path": "Java/LeetCode/1299-replace-elements-with-greatest-element-on-right-side/1299-replace-elements-with-greatest-element-on-right-side.java",
           "sha": "13b13a482507f4abe2fecb1a691ca1897b758e1c",
           "lastSyncedAt": "2026-12-17T18:26:03.514Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1431",
+      "title": "Kids With the Greatest Number of Candies",
+      "slug": "kids-with-the-greatest-number-of-candies",
+      "problemName": "1431-kids-with-the-greatest-number-of-candies",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/",
+      "folderPath": "Java/LeetCode/1431-kids-with-the-greatest-number-of-candies/",
+      "readmePath": "Java/LeetCode/1431-kids-with-the-greatest-number-of-candies/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1431-kids-with-the-greatest-number-of-candies.java",
+          "path": "Java/LeetCode/1431-kids-with-the-greatest-number-of-candies/1431-kids-with-the-greatest-number-of-candies.java",
+          "sha": "1772bb4b889260147d0115d4db007eba66ae0356",
+          "lastSyncedAt": "2026-12-26T05:47:30.231Z"
         }
       ]
     },
