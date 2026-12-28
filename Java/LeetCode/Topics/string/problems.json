@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-27T18:10:05.705Z",
+  "updatedAt": "2026-12-28T18:17:23.312Z",
   "problems": [
     {
       "frontendId": "6",
@@ -264,6 +264,26 @@
           "path": "Java/LeetCode/1021-remove-outermost-parentheses/1021-remove-outermost-parentheses.java",
           "sha": "e8194b32d1f7a8b717a2d1e8766fb812ade4847f",
           "lastSyncedAt": "2026-12-06T16:24:58.781Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1071",
+      "title": "Greatest Common Divisor of Strings",
+      "slug": "greatest-common-divisor-of-strings",
+      "problemName": "1071-greatest-common-divisor-of-strings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/greatest-common-divisor-of-strings/",
+      "folderPath": "Java/LeetCode/1071-greatest-common-divisor-of-strings/",
+      "readmePath": "Java/LeetCode/1071-greatest-common-divisor-of-strings/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1071-greatest-common-divisor-of-strings.java",
+          "path": "Java/LeetCode/1071-greatest-common-divisor-of-strings/1071-greatest-common-divisor-of-strings.java",
+          "sha": "c6d8462e4ae4279f54dcbba90bedd9c668750706",
+          "lastSyncedAt": "2026-12-28T18:17:23.312Z"
         }
       ]
     },
