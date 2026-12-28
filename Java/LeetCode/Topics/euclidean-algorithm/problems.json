@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "euclidean-algorithm",
+    "name": "Euclidean Algorithm",
+    "tagId": "89463"
+  },
+  "updatedAt": "2026-12-28T18:17:23.312Z",
+  "problems": [
+    {
+      "frontendId": "1071",
+      "title": "Greatest Common Divisor of Strings",
+      "slug": "greatest-common-divisor-of-strings",
+      "problemName": "1071-greatest-common-divisor-of-strings",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/greatest-common-divisor-of-strings/",
+      "folderPath": "Java/LeetCode/1071-greatest-common-divisor-of-strings/",
+      "readmePath": "Java/LeetCode/1071-greatest-common-divisor-of-strings/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1071-greatest-common-divisor-of-strings.java",
+          "path": "Java/LeetCode/1071-greatest-common-divisor-of-strings/1071-greatest-common-divisor-of-strings.java",
+          "sha": "c6d8462e4ae4279f54dcbba90bedd9c668750706",
+          "lastSyncedAt": "2026-12-28T18:17:23.312Z"
+        }
+      ]
+    }
+  ]
+}
